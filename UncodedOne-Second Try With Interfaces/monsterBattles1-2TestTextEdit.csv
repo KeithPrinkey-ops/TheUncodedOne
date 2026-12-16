@@ -1,0 +1,5 @@
+PartyID,Characters,GearCollection,EquippedGear
+1,Skeleton,null,Dagger
+2,Skeleton,DaggerItem,nothingEquipped
+2,Skeleton,DaggerItem,nothingEquipped
+3,UncodedOne,null,nothingEquipped
